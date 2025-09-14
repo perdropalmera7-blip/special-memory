@@ -1,0 +1,7 @@
+E:\Programacio 3 archivos\Pruebas\Solution1\Pruebas\bin\Debug\Pruebas.exe.config
+E:\Programacio 3 archivos\Pruebas\Solution1\Pruebas\bin\Debug\Pruebas.exe
+E:\Programacio 3 archivos\Pruebas\Solution1\Pruebas\bin\Debug\Pruebas.pdb
+E:\Programacio 3 archivos\Pruebas\Solution1\Pruebas\obj\Debug\Pruebas.csproj.AssemblyReference.cache
+E:\Programacio 3 archivos\Pruebas\Solution1\Pruebas\obj\Debug\Pruebas.csproj.CoreCompileInputs.cache
+E:\Programacio 3 archivos\Pruebas\Solution1\Pruebas\obj\Debug\Pruebas.exe
+E:\Programacio 3 archivos\Pruebas\Solution1\Pruebas\obj\Debug\Pruebas.pdb

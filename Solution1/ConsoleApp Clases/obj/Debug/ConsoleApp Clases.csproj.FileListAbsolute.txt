@@ -1,0 +1,9 @@
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\bin\Debug\ConsoleApp Clases.exe.config
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\bin\Debug\ConsoleApp Clases.exe
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\bin\Debug\ConsoleApp Clases.pdb
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\obj\Debug\ConsoleApp Clases.csproj.AssemblyReference.cache
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\obj\Debug\ConsoleApp Clases.csproj.CoreCompileInputs.cache
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\obj\Debug\ConsoleApp Clases.exe
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\obj\Debug\ConsoleApp Clases.pdb
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\obj\Debug\ConsoleApp_Clases.Formularios.FormPrincipal.resources
+E:\Programacio 3 archivos\Pruebas\Solution1\ConsoleApp Clases\obj\Debug\ConsoleApp Clases.csproj.GenerateResource.cache
